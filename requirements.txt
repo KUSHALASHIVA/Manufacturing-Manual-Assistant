@@ -1,0 +1,10 @@
+Django>=5.0,<6.0
+djangorestframework>=3.15
+PyMuPDF>=1.24
+numpy
+scikit-learn
+requests
+python-dotenv
+psycopg2-binary
+chromadb
+sentence-transformers
