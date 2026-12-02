@@ -1,5 +1,4 @@
 # Manufacturing Manual Assistant (Django + DRF + RAG)
-
 Engineers pick a machine, ask a maintenance question, and get an answer grounded **only** in that machine's
 manuals, with document ID, revision, PDF page number, the supporting passage, and a link that opens the cited page.
 
